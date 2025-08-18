@@ -17,7 +17,7 @@
         <header><h2>장 목록</h2></header>
         <section>
 
-            <table border="1">
+            <table class="table text-center">
                 <thead>
                     <tr>
                         <td>번호</td>
