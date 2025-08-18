@@ -44,13 +44,28 @@
                         </tr>
                     </thead>
                     <tbody>
-                    <% for(int i= 0  ; i <list.size();i++) {%>
-                        <% if(searchingMenu.equals(list.get(i).get("menu"))){%>
+                    <% if(pointCondition.equals("pointCondition")){%>
+
+                        <% for(int i= 0  ; i <list.size();i++) {%>
+                            <% if((searchingMenu.equals(list.get(i).get("menu")))&& ((double)(list.get(i).get("point")) >= 4) ){%>
+
+                                <tr>
+                                    <td><%=list.get(i).get("menu")%></td>
+                                    <td><%=list.get(i).get("name")%></td>
+                                    <td><%=list.get(i).get("point")%></td>
+                                </tr>
+                            <% } %>
+                        <% } %>
+
+                    <% }else{ %>
+                        <% for(int i= 0  ; i <list.size();i++) {%>
+                            <% if(searchingMenu.equals(list.get(i).get("menu"))){%>
                             <tr>
                                 <td><%=list.get(i).get("menu")%></td>
                                 <td><%=list.get(i).get("name")%></td>
                                 <td><%=list.get(i).get("point")%></td>
                             </tr>
+                            <% } %>
                         <% } %>
                     <% } %>
                     </tbody>
