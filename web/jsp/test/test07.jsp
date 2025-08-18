@@ -47,7 +47,7 @@
                     <% if(pointCondition.equals("pointCondition")){%>
 
                         <% for(int i= 0  ; i <list.size();i++) {%>
-                            <% if((searchingMenu.equals(list.get(i).get("menu")))&& ((double)(list.get(i).get("point")) >= 4) ){%>
+                            <% if((searchingMenu.equals(list.get(i).get("menu")))&& (list.get(i).get("point") >= 4.0) ){%>
 
                                 <tr>
                                     <td><%=list.get(i).get("menu")%></td>
