@@ -1,0 +1,28 @@
+header{
+    width: 1000px;
+    height: 100px;
+}
+nav{
+    width: 1000px;
+    height: 60px;
+}
+
+.main-content{
+    width: 1000px;
+    height: 500px;
+}
+
+section > .artist-info{
+    width: 1000px;
+    height: 200px;
+}
+
+section > .song-list{
+    width: 1000px;
+    height: 300px;
+}
+
+footer{
+    width: 1000px;
+    height: 100px;
+}

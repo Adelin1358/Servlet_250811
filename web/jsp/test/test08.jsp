@@ -18,6 +18,8 @@
    String publisher = request.getParameter("publisher");
    String image = request.getParameter("image");
 
+   //
+    int id = Integer.parseInt(request.getParameter("id"));
 %>
     <div class = "container d-flex">
         <div class="cols-3">

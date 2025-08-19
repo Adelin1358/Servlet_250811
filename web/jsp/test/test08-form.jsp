@@ -78,7 +78,7 @@
                     <td><%= bookList.get(i).get("id")%></td>
                     <td><img src=" <%=bookList.get(i).get("image")%> " width = "200"></td>
                     <td><label><a href="/jsp/test/test08.jsp?title=<%=bookList.get(i).get("title")%>&author=<%=bookList.get(i).get("author")%>&publisher=<%=bookList.get(i).get("publisher")%>&image=<%=bookList.get(i).get("image")%>"/><%=bookList.get(i).get("title")%></label></td>
-                    <td><label><a href="/jsp/test/test08.jsp"/><%=bookList.get(i).get("title")%></label></td>
+                    <td><label><a href="/jsp/test/test08.jsp?id=<%=bookList.get(i).get("id")%>"/><%=bookList.get(i).get("title")%></label></td>
                 </tr>
                 <% } %>
                 </tbody>
